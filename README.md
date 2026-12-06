@@ -23,4 +23,4 @@ https://grillrestaurant-template.netlify.app/
 - `images/` — all images used in the template  
 
 ## Author
-Muhammad Ali — [GitHub Profile](https://github.com/Muhammad-Ali-16)
+Muhammad Ali — [GitHub Profile](https://github.com/maliraza1406)
